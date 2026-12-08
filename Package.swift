@@ -18,7 +18,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "whisper",
-            url: "https://github.com/craterone/whisper-ios/releases/download/1.0.0/whisper.xcframework.zip",
+            url: "https://github.com/craterone/whisper-ios/releases/download/1.0.1/whisper.xcframework.zip",
             checksum: "bd4f002be0e968980f477ee8c8c4f283e085d30e51285c87ebe12265d3769992"
         )
     ]
